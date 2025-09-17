@@ -1,0 +1,63 @@
+name: tarjasom
+description: A Flutter app for reading religious books with splash screen
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  syncfusion_flutter_pdfviewer: ^30.2.7
+  flutter_pdfview: ^1.3.2
+  path_provider: ^2.1.2
+  shared_preferences: ^2.2.2
+  cupertino_icons: ^1.0.6
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.13.1
+
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    # 📌 Sawirada
+    - assets/images/logo.png
+    - assets/images/app.png
+
+    # 📌 Buugaagta 12-ka ah (magacyada la safe-gareeyey)
+    - assets/books/Ajruumi.pdf
+    - assets/books/Bayquuniyah.pdf
+    - assets/books/Caqiidatul_cawaam.pdf
+    - assets/books/Durarul_Bahiyyah.pdf
+    - assets/books/Duruusus_Siiratin_Nabawwiyyah.pdf
+    - assets/books/Laysal_qariibu.pdf
+    - assets/books/Majmuucu_Salaasi_Rasaaili_Finnikaax.pdf
+    - assets/books/Bad_ul_aamaal.pdf
+    - assets/books/Laamiyatu_ibnu_wardi.pdf
+    - assets/books/Magacyada_Alle_iyo_waxyaalaha_loo_aqristo.pdf
+    - assets/books/Muciinul_mucallimiin1.pdf
+    - assets/books/Muciinul_mucallimiin2.pdf
+    - assets/books/Muciinul_mutacallimiin1.pdf
+    - assets/books/Muciinul_mutacallimiin2.pdf
+    - assets/books/Xayaatul_islaam.pdf
+    - assets/books/Arbaciin.pdf
+    - assets/books/Asmaaul_Husnaa.pdf
+    - assets/books/Dahawiyah.pdf
+    - assets/books/Safiinu_najah.pdf
+    - assets/books/Safiinu_Salah.pdf
+
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app.png"
+  adaptive_icon_background: "#0A1A2F"
+  adaptive_icon_foreground: "assets/images/app.png"
